@@ -1,6 +1,6 @@
 package com.github.bogdanovmn.badmshot.user;
 
-import com.github.bogdanovmn.badmshot.infrastructure.security.CurrentUserId;
+import com.github.bogdanovmn.wapp.infrastructure.security.CurrentUserId;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.GetMapping;

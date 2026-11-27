@@ -1,6 +1,6 @@
 package com.github.bogdanovmn.badmshot.content;
 
-import com.github.bogdanovmn.badmshot.infrastructure.security.CurrentUserId;
+import com.github.bogdanovmn.wapp.infrastructure.security.CurrentUserId;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.CacheControl;

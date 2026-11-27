@@ -1,6 +1,6 @@
 package com.github.bogdanovmn.badmshot.content;
 
-import com.github.bogdanovmn.badmshot.infrastructure.security.CurrentUserId;
+import com.github.bogdanovmn.wapp.infrastructure.security.CurrentUserId;
 import com.fasterxml.jackson.annotation.JsonView;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
